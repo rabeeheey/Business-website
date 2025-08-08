@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>റബീഹിന്റെ വെബ്സൈറ്റ്</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e9ecef;
+            color: #343a40;
+            line-height: 1.6;
+            direction: rtl; /* Set text direction to right-to-left for Malayalam content */
+            text-align: right; /* Align text to the right */
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background-color: #007bff;
+            color: #fff;
+            border-radius: 10px 10px 0 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            margin-top: -75px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+        }
+        .content-section {
+            padding: 30px;
+            border-bottom: 1px solid #dee2e6;
+        }
+        h2 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .social-links {
+            text-align: center;
+            padding: 20px;
+        }
+        .social-links a {
+            color: #007bff;
+            font-size: 2em;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .social-links a:hover {
+            color: #0056b3;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+        .hobby-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .hobby-item img {
+            width: 50px;
+            height: 50px;
+            margin-left: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>റബീഹ്</h1>
+            <p>ദൈവവിശ്വാസിയും ഭാഷാസ്നേഹിയും</p>
+        </header>
+
+        <img src="https://via.placeholder.com/150" alt="റബീഹിന്റെ ചിത്രം" class="profile-pic">
+
+        <div class="content-section">
+            <h2>എന്നെക്കുറിച്ച്</h2>
+            <p>
+                ഞാൻ റബീഹ്. നല്ല ദിനിബോധമുള്ള ഒരു കുട്ടിയാണ്. എനിക്ക് ഫുട്ബോൾ കളികാണാൻ വളരെ ഇഷ്ടമാണ്. കൂടാതെ, ഭാഷകൾ പഠിക്കുന്നതും ഉപയോഗിക്കുന്നതും എന്റെ ഒരു ഹോബിയാണ്.
+            </p>
+        </div>
+
+        <div class="content-section">
+            <h2>കഴിവുകൾ</h2>
+            <ul>
+                <li><strong>ഇംഗ്ലീഷ്:</strong> ഈ ഭാഷയിൽ എനിക്ക് നല്ല പ്രാവീണ്യമുണ്ട്.</li>
+                <li><strong>അറബിക്:</strong> അറബിയിലും ഞാൻ expert ആണ്.</li>
+            </ul>
+        </div>
+        
+        <div class="content-section">
+            <h2>ഇഷ്ടവിഭവങ്ങൾ & ഹോബികൾ</h2>
+            <div class="hobby-item">
+                <span>എന്റെ ഇഷ്ട്ടപെട്ട മിഠായി മഞ്ചാണ്.</span>
+                <img src="https://via.placeholder.com/50x50?text=Munch" alt="മഞ്ച് മിഠായി">
+            </div>
+            <div class="hobby-item">
+                <span>ഫുട്ബോൾ കാണുന്നത് എനിക്ക് വളരെ ഇഷ്ടമാണ്.</span>
+                <img src="https://via.placeholder.com/50x50?text=Football" alt="ഫുട്ബോൾ">
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>കുടുംബം</h2>
+            <p>
+                എന്റെ കുടുംബത്തിൽ എന്റെ ഉമ്മ, ഉപ്പ, ഒരു സഹോദരി, സഹോദരങ്ങൾ എന്നിവരുൾപ്പെടുന്നു.
+            </p>
+        </div>
+
+        <div class="social-links">
+            <h2>എന്നെ പിന്തുടരുക</h2>
+            <a href="https://www.youtube.com/@your_username" target="_blank">YouTube</a>
+            <a href="https://www.instagram.com/your_username/" target="_blank">Instagram</a>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 റബീഹ്. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം.</p>
+    </div>
+
+</body>
+</html>
